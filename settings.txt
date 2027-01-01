@@ -1,0 +1,10 @@
+--- border ---
+border: rounded
+--- arrow ---
+arrow: classic
+--- theme ---
+theme: gold
+--- color ---
+color: gold
+--- background ---
+background: gold

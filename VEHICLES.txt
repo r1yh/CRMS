@@ -1,0 +1,1367 @@
+--- tst ---
+id: 1
+model: toyota vios
+year: 2023
+plate: vab 1297
+rm/day: 95
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: white
+mileage: 44137
+status: available
+deposit: 200
+last_service: 2026-10-02
+insurance_expiry: 2027-02-02
+road_tax_expiry: 2027-02-02
+branch: kuala lumpur
+
+--- tst ---
+id: 2
+model: toyota yaris
+year: 2024
+plate: brs 1394
+rm/day: 90
+category: hatchback
+gear: automatic
+fuel: petrol
+seats: 5
+color: silver
+mileage: 33274
+status: available
+deposit: 200
+last_service: 2026-11-03
+insurance_expiry: 2027-03-03
+road_tax_expiry: 2027-03-03
+branch: petaling jaya
+
+--- tst ---
+id: 3
+model: toyota corolla altis
+year: 2021
+plate: wqk 1491
+rm/day: 140
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: black
+mileage: 66411
+status: available
+deposit: 300
+last_service: 2026-12-04
+insurance_expiry: 2027-04-04
+road_tax_expiry: 2027-04-04
+branch: shah alam
+
+--- tst ---
+id: 4
+model: toyota camry
+year: 2026
+plate: vct 1588
+rm/day: 190
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: grey
+mileage: 11548
+status: rented
+deposit: 400
+last_service: 2026-09-05
+insurance_expiry: 2027-05-05
+road_tax_expiry: 2027-05-05
+branch: subang jaya
+
+--- tst ---
+id: 5
+model: toyota corolla cross
+year: 2022
+plate: bpn 1685
+rm/day: 180
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: blue
+mileage: 55685
+status: available
+deposit: 400
+last_service: 2026-10-06
+insurance_expiry: 2027-06-06
+road_tax_expiry: 2027-06-06
+branch: kuala lumpur
+
+--- tst ---
+id: 6
+model: toyota rav4
+year: 2022
+plate: wxy 1782
+rm/day: 240
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: red
+mileage: 55822
+status: available
+deposit: 500
+last_service: 2026-11-07
+insurance_expiry: 2027-07-07
+road_tax_expiry: 2027-07-07
+branch: petaling jaya
+
+--- tst ---
+id: 7
+model: toyota fortuner
+year: 2024
+plate: vdf 1879
+rm/day: 260
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: brown
+mileage: 33959
+status: available
+deposit: 600
+last_service: 2026-12-08
+insurance_expiry: 2027-08-08
+road_tax_expiry: 2027-08-08
+branch: shah alam
+
+--- tst ---
+id: 8
+model: toyota hilux
+year: 2025
+plate: bth 1976
+rm/day: 230
+category: pickup
+gear: automatic
+fuel: diesel
+seats: 5
+color: white
+mileage: 23096
+status: rented
+deposit: 500
+last_service: 2026-09-09
+insurance_expiry: 2027-09-09
+road_tax_expiry: 2027-09-09
+branch: subang jaya
+
+--- tst ---
+id: 9
+model: toyota innova
+year: 2023
+plate: vab 2073
+rm/day: 200
+category: mpv
+gear: automatic
+fuel: petrol
+seats: 7
+color: silver
+mileage: 45233
+status: available
+deposit: 400
+last_service: 2026-10-10
+insurance_expiry: 2027-10-10
+road_tax_expiry: 2027-10-10
+branch: kuala lumpur
+
+--- tst ---
+id: 10
+model: toyota alphard
+year: 2022
+plate: brs 2170
+rm/day: 650
+category: mpv
+gear: automatic
+fuel: petrol
+seats: 7
+color: black
+mileage: 56370
+status: available
+deposit: 1300
+last_service: 2026-11-11
+insurance_expiry: 2027-11-11
+road_tax_expiry: 2027-11-11
+branch: petaling jaya
+
+--- tst ---
+id: 11
+model: toyota vellfire
+year: 2023
+plate: wqk 2267
+rm/day: 600
+category: mpv
+gear: automatic
+fuel: petrol
+seats: 7
+color: grey
+mileage: 45507
+status: available
+deposit: 1200
+last_service: 2026-12-12
+insurance_expiry: 2027-12-12
+road_tax_expiry: 2027-12-12
+branch: shah alam
+
+--- tst ---
+id: 12
+model: toyota land cruiser
+year: 2024
+plate: vct 2364
+rm/day: 550
+category: suv
+gear: automatic
+fuel: petrol
+seats: 7
+color: blue
+mileage: 34644
+status: rented
+deposit: 1100
+last_service: 2026-09-13
+insurance_expiry: 2027-01-13
+road_tax_expiry: 2027-01-13
+branch: subang jaya
+
+--- tst ---
+id: 13
+model: honda city
+year: 2025
+plate: bpn 2461
+rm/day: 105
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: red
+mileage: 23781
+status: maintenance
+deposit: 300
+last_service: 2026-10-14
+insurance_expiry: 2027-02-14
+road_tax_expiry: 2027-02-14
+branch: kuala lumpur
+
+--- tst ---
+id: 14
+model: honda city hatchback
+year: 2026
+plate: wxy 2558
+rm/day: 110
+category: hatchback
+gear: automatic
+fuel: petrol
+seats: 5
+color: brown
+mileage: 12918
+status: available
+deposit: 300
+last_service: 2026-11-15
+insurance_expiry: 2027-03-15
+road_tax_expiry: 2027-03-15
+branch: petaling jaya
+
+--- tst ---
+id: 15
+model: honda civic
+year: 2020
+plate: vdf 2655
+rm/day: 160
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: white
+mileage: 79055
+status: available
+deposit: 400
+last_service: 2026-12-16
+insurance_expiry: 2027-04-16
+road_tax_expiry: 2027-04-16
+branch: shah alam
+
+--- tst ---
+id: 16
+model: honda accord
+year: 2023
+plate: bth 2752
+rm/day: 220
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: silver
+mileage: 46192
+status: rented
+deposit: 500
+last_service: 2026-09-17
+insurance_expiry: 2027-05-17
+road_tax_expiry: 2027-05-17
+branch: subang jaya
+
+--- tst ---
+id: 17
+model: honda hr-v
+year: 2024
+plate: vab 2849
+rm/day: 170
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: black
+mileage: 35329
+status: available
+deposit: 400
+last_service: 2026-10-18
+insurance_expiry: 2027-06-18
+road_tax_expiry: 2027-06-18
+branch: kuala lumpur
+
+--- tst ---
+id: 18
+model: honda cr-v
+year: 2021
+plate: brs 2946
+rm/day: 220
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: grey
+mileage: 68466
+status: available
+deposit: 500
+last_service: 2026-11-19
+insurance_expiry: 2027-07-19
+road_tax_expiry: 2027-07-19
+branch: petaling jaya
+
+--- tst ---
+id: 19
+model: honda br-v
+year: 2026
+plate: wqk 3043
+rm/day: 150
+category: suv
+gear: automatic
+fuel: petrol
+seats: 7
+color: blue
+mileage: 13603
+status: available
+deposit: 300
+last_service: 2026-12-20
+insurance_expiry: 2027-08-20
+road_tax_expiry: 2027-08-20
+branch: shah alam
+
+--- tst ---
+id: 20
+model: honda jazz
+year: 2022
+plate: vct 3140
+rm/day: 90
+category: hatchback
+gear: automatic
+fuel: petrol
+seats: 5
+color: red
+mileage: 57740
+status: rented
+deposit: 200
+last_service: 2026-09-21
+insurance_expiry: 2027-09-21
+road_tax_expiry: 2027-09-21
+branch: subang jaya
+
+--- tst ---
+id: 21
+model: perodua axia
+year: 2022
+plate: bpn 3237
+rm/day: 65
+category: hatchback
+gear: automatic
+fuel: petrol
+seats: 5
+color: brown
+mileage: 57877
+status: available
+deposit: 200
+last_service: 2026-10-22
+insurance_expiry: 2027-10-22
+road_tax_expiry: 2027-10-22
+branch: kuala lumpur
+
+--- tst ---
+id: 22
+model: perodua myvi
+year: 2024
+plate: wxy 3334
+rm/day: 80
+category: hatchback
+gear: automatic
+fuel: petrol
+seats: 5
+color: white
+mileage: 36014
+status: available
+deposit: 200
+last_service: 2026-11-23
+insurance_expiry: 2027-11-23
+road_tax_expiry: 2027-11-23
+branch: petaling jaya
+
+--- tst ---
+id: 23
+model: perodua bezza
+year: 2025
+plate: vdf 3431
+rm/day: 75
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: silver
+mileage: 25151
+status: available
+deposit: 200
+last_service: 2026-12-24
+insurance_expiry: 2027-12-24
+road_tax_expiry: 2027-12-24
+branch: shah alam
+
+--- tst ---
+id: 24
+model: perodua ativa
+year: 2023
+plate: bth 3528
+rm/day: 120
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: black
+mileage: 47288
+status: rented
+deposit: 300
+last_service: 2026-09-25
+insurance_expiry: 2027-01-25
+road_tax_expiry: 2027-01-25
+branch: subang jaya
+
+--- tst ---
+id: 25
+model: perodua alza
+year: 2022
+plate: vab 3625
+rm/day: 130
+category: mpv
+gear: automatic
+fuel: petrol
+seats: 7
+color: grey
+mileage: 58425
+status: available
+deposit: 300
+last_service: 2026-10-26
+insurance_expiry: 2027-02-26
+road_tax_expiry: 2027-02-26
+branch: kuala lumpur
+
+--- tst ---
+id: 26
+model: perodua aruz
+year: 2023
+plate: brs 3722
+rm/day: 135
+category: suv
+gear: automatic
+fuel: petrol
+seats: 7
+color: blue
+mileage: 47562
+status: maintenance
+deposit: 300
+last_service: 2026-11-27
+insurance_expiry: 2027-03-27
+road_tax_expiry: 2027-03-27
+branch: petaling jaya
+
+--- tst ---
+id: 27
+model: proton saga
+year: 2024
+plate: wqk 3819
+rm/day: 70
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: red
+mileage: 36699
+status: available
+deposit: 200
+last_service: 2026-12-01
+insurance_expiry: 2027-04-01
+road_tax_expiry: 2027-04-01
+branch: shah alam
+
+--- tst ---
+id: 28
+model: proton persona
+year: 2025
+plate: vct 3916
+rm/day: 85
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: brown
+mileage: 25836
+status: rented
+deposit: 200
+last_service: 2026-09-02
+insurance_expiry: 2027-05-02
+road_tax_expiry: 2027-05-02
+branch: subang jaya
+
+--- tst ---
+id: 29
+model: proton iriz
+year: 2026
+plate: bpn 4013
+rm/day: 80
+category: hatchback
+gear: automatic
+fuel: petrol
+seats: 5
+color: white
+mileage: 14973
+status: available
+deposit: 200
+last_service: 2026-10-03
+insurance_expiry: 2027-06-03
+road_tax_expiry: 2027-06-03
+branch: kuala lumpur
+
+--- tst ---
+id: 30
+model: proton x50
+year: 2020
+plate: wxy 4110
+rm/day: 145
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: silver
+mileage: 81110
+status: available
+deposit: 300
+last_service: 2026-11-04
+insurance_expiry: 2027-07-04
+road_tax_expiry: 2027-07-04
+branch: petaling jaya
+
+--- tst ---
+id: 31
+model: proton x70
+year: 2023
+plate: vdf 4207
+rm/day: 180
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: black
+mileage: 48247
+status: available
+deposit: 400
+last_service: 2026-12-05
+insurance_expiry: 2027-08-05
+road_tax_expiry: 2027-08-05
+branch: shah alam
+
+--- tst ---
+id: 32
+model: proton x90
+year: 2024
+plate: bth 4304
+rm/day: 230
+category: suv
+gear: automatic
+fuel: petrol
+seats: 7
+color: grey
+mileage: 37384
+status: rented
+deposit: 500
+last_service: 2026-09-06
+insurance_expiry: 2027-09-06
+road_tax_expiry: 2027-09-06
+branch: subang jaya
+
+--- tst ---
+id: 33
+model: proton s70
+year: 2024
+plate: vab 4401
+rm/day: 130
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: blue
+mileage: 37521
+status: available
+deposit: 300
+last_service: 2026-10-07
+insurance_expiry: 2027-10-07
+road_tax_expiry: 2027-10-07
+branch: kuala lumpur
+
+--- tst ---
+id: 34
+model: nissan almera
+year: 2026
+plate: brs 4498
+rm/day: 100
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: red
+mileage: 15658
+status: available
+deposit: 200
+last_service: 2026-11-08
+insurance_expiry: 2027-11-08
+road_tax_expiry: 2027-11-08
+branch: petaling jaya
+
+--- tst ---
+id: 35
+model: nissan x-trail
+year: 2022
+plate: wqk 4595
+rm/day: 180
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: brown
+mileage: 59795
+status: available
+deposit: 400
+last_service: 2026-12-09
+insurance_expiry: 2027-12-09
+road_tax_expiry: 2027-12-09
+branch: shah alam
+
+--- tst ---
+id: 36
+model: nissan serena
+year: 2022
+plate: vct 4692
+rm/day: 230
+category: mpv
+gear: automatic
+fuel: petrol
+seats: 7
+color: white
+mileage: 59932
+status: rented
+deposit: 500
+last_service: 2026-09-10
+insurance_expiry: 2027-01-10
+road_tax_expiry: 2027-01-10
+branch: subang jaya
+
+--- tst ---
+id: 37
+model: nissan navara
+year: 2024
+plate: bpn 4789
+rm/day: 210
+category: pickup
+gear: automatic
+fuel: diesel
+seats: 5
+color: silver
+mileage: 38069
+status: available
+deposit: 500
+last_service: 2026-10-11
+insurance_expiry: 2027-02-11
+road_tax_expiry: 2027-02-11
+branch: kuala lumpur
+
+--- tst ---
+id: 38
+model: mazda 2
+year: 2025
+plate: wxy 4886
+rm/day: 105
+category: hatchback
+gear: automatic
+fuel: petrol
+seats: 5
+color: black
+mileage: 27206
+status: available
+deposit: 300
+last_service: 2026-11-12
+insurance_expiry: 2027-03-12
+road_tax_expiry: 2027-03-12
+branch: petaling jaya
+
+--- tst ---
+id: 39
+model: mazda 3
+year: 2023
+plate: vdf 4983
+rm/day: 155
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: grey
+mileage: 49343
+status: maintenance
+deposit: 400
+last_service: 2026-12-13
+insurance_expiry: 2027-04-13
+road_tax_expiry: 2027-04-13
+branch: shah alam
+
+--- tst ---
+id: 40
+model: mazda cx-3
+year: 2022
+plate: bth 5080
+rm/day: 150
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: blue
+mileage: 60480
+status: rented
+deposit: 300
+last_service: 2026-09-14
+insurance_expiry: 2027-05-14
+road_tax_expiry: 2027-05-14
+branch: subang jaya
+
+--- tst ---
+id: 41
+model: mazda cx-5
+year: 2023
+plate: vab 5177
+rm/day: 210
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: red
+mileage: 49617
+status: available
+deposit: 500
+last_service: 2026-10-15
+insurance_expiry: 2027-06-15
+road_tax_expiry: 2027-06-15
+branch: kuala lumpur
+
+--- tst ---
+id: 42
+model: mazda cx-8
+year: 2024
+plate: brs 5274
+rm/day: 280
+category: suv
+gear: automatic
+fuel: petrol
+seats: 7
+color: brown
+mileage: 38754
+status: available
+deposit: 600
+last_service: 2026-11-16
+insurance_expiry: 2027-07-16
+road_tax_expiry: 2027-07-16
+branch: petaling jaya
+
+--- tst ---
+id: 43
+model: mitsubishi xpander
+year: 2025
+plate: wqk 5371
+rm/day: 155
+category: mpv
+gear: automatic
+fuel: petrol
+seats: 7
+color: white
+mileage: 27891
+status: available
+deposit: 400
+last_service: 2026-12-17
+insurance_expiry: 2027-08-17
+road_tax_expiry: 2027-08-17
+branch: shah alam
+
+--- tst ---
+id: 44
+model: mitsubishi triton
+year: 2026
+plate: vct 5468
+rm/day: 220
+category: pickup
+gear: automatic
+fuel: diesel
+seats: 5
+color: silver
+mileage: 17028
+status: rented
+deposit: 500
+last_service: 2026-09-18
+insurance_expiry: 2027-09-18
+road_tax_expiry: 2027-09-18
+branch: subang jaya
+
+--- tst ---
+id: 45
+model: mitsubishi outlander
+year: 2020
+plate: bpn 5565
+rm/day: 190
+category: suv
+gear: automatic
+fuel: petrol
+seats: 7
+color: black
+mileage: 83165
+status: available
+deposit: 400
+last_service: 2026-10-19
+insurance_expiry: 2027-10-19
+road_tax_expiry: 2027-10-19
+branch: kuala lumpur
+
+--- tst ---
+id: 46
+model: hyundai elantra
+year: 2023
+plate: wxy 5662
+rm/day: 130
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: grey
+mileage: 50302
+status: available
+deposit: 300
+last_service: 2026-11-20
+insurance_expiry: 2027-11-20
+road_tax_expiry: 2027-11-20
+branch: petaling jaya
+
+--- tst ---
+id: 47
+model: hyundai tucson
+year: 2024
+plate: vdf 5759
+rm/day: 190
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: blue
+mileage: 39439
+status: available
+deposit: 400
+last_service: 2026-12-21
+insurance_expiry: 2027-12-21
+road_tax_expiry: 2027-12-21
+branch: shah alam
+
+--- tst ---
+id: 48
+model: hyundai santa fe
+year: 2021
+plate: bth 5856
+rm/day: 260
+category: suv
+gear: automatic
+fuel: petrol
+seats: 7
+color: red
+mileage: 72576
+status: rented
+deposit: 600
+last_service: 2026-09-22
+insurance_expiry: 2027-01-22
+road_tax_expiry: 2027-01-22
+branch: subang jaya
+
+--- tst ---
+id: 49
+model: hyundai staria
+year: 2026
+plate: vab 5953
+rm/day: 330
+category: mpv
+gear: automatic
+fuel: petrol
+seats: 9
+color: brown
+mileage: 17713
+status: available
+deposit: 700
+last_service: 2026-10-23
+insurance_expiry: 2027-02-23
+road_tax_expiry: 2027-02-23
+branch: kuala lumpur
+
+--- tst ---
+id: 50
+model: kia picanto
+year: 2022
+plate: brs 6050
+rm/day: 80
+category: hatchback
+gear: automatic
+fuel: petrol
+seats: 5
+color: white
+mileage: 61850
+status: available
+deposit: 200
+last_service: 2026-11-24
+insurance_expiry: 2027-03-24
+road_tax_expiry: 2027-03-24
+branch: petaling jaya
+
+--- tst ---
+id: 51
+model: kia cerato
+year: 2022
+plate: wqk 6147
+rm/day: 120
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: silver
+mileage: 61987
+status: available
+deposit: 300
+last_service: 2026-12-25
+insurance_expiry: 2027-04-25
+road_tax_expiry: 2027-04-25
+branch: shah alam
+
+--- tst ---
+id: 52
+model: kia sportage
+year: 2024
+plate: vct 6244
+rm/day: 190
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: black
+mileage: 40124
+status: maintenance
+deposit: 400
+last_service: 2026-09-26
+insurance_expiry: 2027-05-26
+road_tax_expiry: 2027-05-26
+branch: subang jaya
+
+--- tst ---
+id: 53
+model: kia carnival
+year: 2025
+plate: bpn 6341
+rm/day: 320
+category: mpv
+gear: automatic
+fuel: petrol
+seats: 8
+color: grey
+mileage: 29261
+status: available
+deposit: 700
+last_service: 2026-10-27
+insurance_expiry: 2027-06-27
+road_tax_expiry: 2027-06-27
+branch: kuala lumpur
+
+--- tst ---
+id: 54
+model: ford ranger
+year: 2023
+plate: wxy 6438
+rm/day: 240
+category: pickup
+gear: automatic
+fuel: diesel
+seats: 5
+color: blue
+mileage: 51398
+status: available
+deposit: 500
+last_service: 2026-11-01
+insurance_expiry: 2027-07-01
+road_tax_expiry: 2027-07-01
+branch: petaling jaya
+
+--- tst ---
+id: 55
+model: ford everest
+year: 2022
+plate: vdf 6535
+rm/day: 320
+category: suv
+gear: automatic
+fuel: diesel
+seats: 7
+color: red
+mileage: 62535
+status: available
+deposit: 700
+last_service: 2026-12-02
+insurance_expiry: 2027-08-02
+road_tax_expiry: 2027-08-02
+branch: shah alam
+
+--- tst ---
+id: 56
+model: ford mustang
+year: 2023
+plate: bth 6632
+rm/day: 650
+category: coupe
+gear: automatic
+fuel: petrol
+seats: 4
+color: brown
+mileage: 51672
+status: rented
+deposit: 1300
+last_service: 2026-09-03
+insurance_expiry: 2027-09-03
+road_tax_expiry: 2027-09-03
+branch: subang jaya
+
+--- tst ---
+id: 57
+model: isuzu d-max
+year: 2024
+plate: vab 6729
+rm/day: 210
+category: pickup
+gear: automatic
+fuel: diesel
+seats: 5
+color: white
+mileage: 40809
+status: available
+deposit: 500
+last_service: 2026-10-04
+insurance_expiry: 2027-10-04
+road_tax_expiry: 2027-10-04
+branch: kuala lumpur
+
+--- tst ---
+id: 58
+model: subaru forester
+year: 2025
+plate: brs 6826
+rm/day: 220
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: silver
+mileage: 29946
+status: available
+deposit: 500
+last_service: 2026-11-05
+insurance_expiry: 2027-11-05
+road_tax_expiry: 2027-11-05
+branch: petaling jaya
+
+--- tst ---
+id: 59
+model: subaru xv
+year: 2026
+plate: wqk 6923
+rm/day: 170
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: black
+mileage: 19083
+status: available
+deposit: 400
+last_service: 2026-12-06
+insurance_expiry: 2027-12-06
+road_tax_expiry: 2027-12-06
+branch: shah alam
+
+--- tst ---
+id: 60
+model: volkswagen polo
+year: 2020
+plate: vct 7020
+rm/day: 100
+category: hatchback
+gear: automatic
+fuel: petrol
+seats: 5
+color: grey
+mileage: 85220
+status: rented
+deposit: 200
+last_service: 2026-09-07
+insurance_expiry: 2027-01-07
+road_tax_expiry: 2027-01-07
+branch: subang jaya
+
+--- tst ---
+id: 61
+model: volkswagen golf
+year: 2023
+plate: bpn 7117
+rm/day: 180
+category: hatchback
+gear: automatic
+fuel: petrol
+seats: 5
+color: blue
+mileage: 52357
+status: available
+deposit: 400
+last_service: 2026-10-08
+insurance_expiry: 2027-02-08
+road_tax_expiry: 2027-02-08
+branch: kuala lumpur
+
+--- tst ---
+id: 62
+model: volkswagen tiguan
+year: 2024
+plate: wxy 7214
+rm/day: 240
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: red
+mileage: 41494
+status: available
+deposit: 500
+last_service: 2026-11-09
+insurance_expiry: 2027-03-09
+road_tax_expiry: 2027-03-09
+branch: petaling jaya
+
+--- tst ---
+id: 63
+model: bmw 320i
+year: 2021
+plate: vdf 7311
+rm/day: 350
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: brown
+mileage: 74631
+status: available
+deposit: 700
+last_service: 2026-12-10
+insurance_expiry: 2027-04-10
+road_tax_expiry: 2027-04-10
+branch: shah alam
+
+--- tst ---
+id: 64
+model: bmw 530i
+year: 2026
+plate: bth 7408
+rm/day: 480
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: white
+mileage: 19768
+status: rented
+deposit: 1000
+last_service: 2026-09-11
+insurance_expiry: 2027-05-11
+road_tax_expiry: 2027-05-11
+branch: subang jaya
+
+--- tst ---
+id: 65
+model: bmw x3
+year: 2022
+plate: vab 7505
+rm/day: 450
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: silver
+mileage: 63905
+status: maintenance
+deposit: 900
+last_service: 2026-10-12
+insurance_expiry: 2027-06-12
+road_tax_expiry: 2027-06-12
+branch: kuala lumpur
+
+--- tst ---
+id: 66
+model: bmw x5
+year: 2022
+plate: brs 7602
+rm/day: 650
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: black
+mileage: 64042
+status: available
+deposit: 1300
+last_service: 2026-11-13
+insurance_expiry: 2027-07-13
+road_tax_expiry: 2027-07-13
+branch: petaling jaya
+
+--- tst ---
+id: 67
+model: mercedes-benz c200
+year: 2024
+plate: wqk 7699
+rm/day: 390
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: grey
+mileage: 42179
+status: available
+deposit: 800
+last_service: 2026-12-14
+insurance_expiry: 2027-08-14
+road_tax_expiry: 2027-08-14
+branch: shah alam
+
+--- tst ---
+id: 68
+model: mercedes-benz e200
+year: 2025
+plate: vct 7796
+rm/day: 520
+category: sedan
+gear: automatic
+fuel: petrol
+seats: 5
+color: blue
+mileage: 31316
+status: rented
+deposit: 1100
+last_service: 2026-09-15
+insurance_expiry: 2027-09-15
+road_tax_expiry: 2027-09-15
+branch: subang jaya
+
+--- tst ---
+id: 69
+model: mercedes-benz glc 300
+year: 2023
+plate: bpn 7893
+rm/day: 550
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: red
+mileage: 53453
+status: available
+deposit: 1100
+last_service: 2026-10-16
+insurance_expiry: 2027-10-16
+road_tax_expiry: 2027-10-16
+branch: kuala lumpur
+
+--- tst ---
+id: 70
+model: volvo xc60
+year: 2022
+plate: wxy 7990
+rm/day: 430
+category: suv
+gear: automatic
+fuel: petrol
+seats: 5
+color: brown
+mileage: 64590
+status: available
+deposit: 900
+last_service: 2026-11-17
+insurance_expiry: 2027-11-17
+road_tax_expiry: 2027-11-17
+branch: petaling jaya
+
+--- tst ---
+id: 71
+model: byd atto 3
+year: 2024
+plate: vdf 8087
+rm/day: 200
+category: suv
+gear: automatic
+fuel: electric
+seats: 5
+color: white
+mileage: 42727
+status: available
+deposit: 400
+last_service: 2026-12-18
+insurance_expiry: 2027-12-18
+road_tax_expiry: 2027-12-18
+branch: shah alam
+
+--- tst ---
+id: 72
+model: tesla model 3
+year: 2024
+plate: bth 8184
+rm/day: 350
+category: sedan
+gear: automatic
+fuel: electric
+seats: 5
+color: silver
+mileage: 42864
+status: rented
+deposit: 700
+last_service: 2026-09-19
+insurance_expiry: 2027-01-19
+road_tax_expiry: 2027-01-19
+branch: subang jaya

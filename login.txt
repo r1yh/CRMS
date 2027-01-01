@@ -1,0 +1,15 @@
+--- admin ---
+email: a
+password: ss
+
+--- rental ---
+email: r
+password: rr
+
+--- finance ---
+email: f
+password: ff
+
+--- maintenance ---
+email: e
+password: p
